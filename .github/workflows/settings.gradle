@@ -1,0 +1,2 @@
+rootProject.name = "WM8850Mixer4Ch"
+include ':app'
